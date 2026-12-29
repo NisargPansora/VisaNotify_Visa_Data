@@ -4720,6 +4720,7 @@ application_number,status
 81138842,Refused
 81140352,Approved
 81140442,Approved
+81140632,Approved
 81141142,Approved
 81141432,Approved
 81141502,Approved
@@ -43800,6 +43801,7 @@ application_number,status
 86276142,Approved
 86276292,Approved
 86276402,Approved
+86276552,Refused
 86276612,Approved
 86276632,Approved
 86277002,Refused
@@ -43830,6 +43832,7 @@ application_number,status
 86283782,Approved
 86283792,Approved
 86284922,Refused
+86284992,Approved
 86285522,Refused
 86285532,Approved
 86285542,Approved
@@ -44981,6 +44984,7 @@ application_number,status
 86464532,Approved
 86464582,Approved
 86464592,Approved
+86464692,Approved
 86464712,Approved
 86464742,Approved
 86464772,Approved
@@ -45251,6 +45255,7 @@ application_number,status
 86503802,Approved
 86503842,Refused
 86503872,Approved
+86504262,Approved
 86504302,Approved
 86504322,Refused
 86504392,Refused
@@ -45788,6 +45793,7 @@ application_number,status
 86588632,Approved
 86588862,Approved
 86589022,Approved
+86589642,Approved
 86589962,Approved
 86590352,Approved
 86590532,Approved
@@ -45802,6 +45808,7 @@ application_number,status
 86593172,Approved
 86593182,Approved
 86593242,Approved
+86593282,Refused
 86593332,Refused
 86593342,Approved
 86593392,Approved
@@ -45829,6 +45836,7 @@ application_number,status
 86594422,Approved
 86594442,Approved
 86594482,Approved
+86594532,Refused
 86594572,Approved
 86594722,Approved
 86594782,Approved
@@ -45844,6 +45852,7 @@ application_number,status
 86595462,Approved
 86595512,Approved
 86595542,Approved
+86595732,Approved
 86595742,Approved
 86595902,Approved
 86595942,Refused
@@ -45856,6 +45865,7 @@ application_number,status
 86596502,Refused
 86596842,Approved
 86596852,Approved
+86596932,Refused
 86597022,Approved
 86597042,Refused
 86597132,Approved
@@ -45950,12 +45960,14 @@ application_number,status
 86616582,Approved
 86617052,Approved
 86617092,Refused
+86617102,Approved
 86617132,Approved
 86617292,Refused
 86617312,Approved
 86617442,Refused
 86617462,Refused
 86617572,Approved
+86617662,Refused
 86617872,Approved
 86617882,Approved
 86617952,Refused
@@ -46082,8 +46094,11 @@ application_number,status
 86636892,Approved
 86636922,Approved
 86636982,Approved
+86637512,Approved
 86637642,Approved
 86637802,Approved
+86638082,Approved
+86639372,Approved
 86639422,Refused
 86639652,Approved
 86639942,Approved
@@ -46135,10 +46150,12 @@ application_number,status
 86648132,Approved
 86648202,Refused
 86648232,Approved
+86648622,Refused
 86648672,Approved
 86648762,Refused
 86648892,Approved
 86649012,Approved
+86649132,Refused
 86649172,Approved
 86649242,Approved
 86649352,Refused
@@ -46151,6 +46168,8 @@ application_number,status
 86649902,Refused
 86649992,Approved
 86650292,Approved
+86650312,Refused
+86650372,Refused
 86650552,Refused
 86650612,Refused
 86650682,Approved
@@ -46173,9 +46192,12 @@ application_number,status
 86652942,Approved
 86652952,Approved
 86653062,Approved
+86653092,Approved
 86653632,Approved
 86654132,Refused
+86654382,Approved
 86654422,Approved
+86654472,Approved
 86654512,Approved
 86655162,Approved
 86655432,Approved
@@ -46326,6 +46348,7 @@ application_number,status
 86680652,Refused
 86680702,Approved
 86680982,Approved
+86681302,Refused
 86681772,Approved
 86681952,Refused
 86682062,Approved
@@ -46348,6 +46371,7 @@ application_number,status
 86687932,Approved
 86688252,Approved
 86688702,Approved
+86688862,Refused
 86688872,Approved
 86688932,Refused
 86688942,Refused
@@ -46389,6 +46413,7 @@ application_number,status
 86691192,Approved
 86691282,Approved
 86691292,Refused
+86691362,Refused
 86691402,Refused
 86691442,Refused
 86691502,Refused
@@ -46417,6 +46442,7 @@ application_number,status
 86698972,Approved
 86699012,Approved
 86699302,Refused
+86699412,Approved
 86699502,Refused
 86699542,Approved
 86699622,Approved
@@ -46453,10 +46479,13 @@ application_number,status
 86707842,Approved
 86707852,Approved
 86707902,Refused
+86707912,Approved
 86707932,Approved
 86707962,Approved
 86708042,Approved
 86708052,Refused
+86708082,Approved
+86708092,Approved
 86708172,Approved
 86708262,Approved
 86708272,Approved
@@ -46465,6 +46494,7 @@ application_number,status
 86708352,Refused
 86708362,Approved
 86708512,Approved
+86708522,Approved
 86708612,Refused
 86708682,Approved
 86708722,Approved
@@ -46532,6 +46562,7 @@ application_number,status
 86715552,Approved
 86716032,Approved
 86716862,Approved
+86717982,Approved
 86717992,Refused
 86718392,Approved
 86718682,Approved
@@ -46561,6 +46592,7 @@ application_number,status
 86724162,Approved
 86724222,Refused
 86724302,Approved
+86724352,Approved
 86724512,Approved
 86724572,Approved
 86724682,Refused
@@ -46568,6 +46600,7 @@ application_number,status
 86724872,Refused
 86724892,Refused
 86725072,Approved
+86725102,Refused
 86725142,Approved
 86725172,Refused
 86725282,Refused
@@ -46579,6 +46612,7 @@ application_number,status
 86725842,Approved
 86725942,Refused
 86725982,Approved
+86725992,Approved
 86726012,Refused
 86726042,Approved
 86726342,Refused
@@ -46653,7 +46687,9 @@ application_number,status
 86741382,Approved
 86741542,Approved
 86741562,Refused
+86741612,Approved
 86741642,Refused
+86741772,Approved
 86741792,Refused
 86741862,Approved
 86741882,Approved
@@ -46725,14 +46761,18 @@ application_number,status
 86749752,Approved
 86750202,Approved
 86750682,Approved
+86751092,Approved
 86751392,Approved
 86751472,Approved
 86751592,Approved
 86753122,Approved
 86753232,Approved
+86753492,Refused
 86753562,Approved
 86753902,Approved
 86754072,Approved
+86755722,Approved
+86755962,Approved
 86756062,Approved
 86756632,Approved
 86756802,Approved
@@ -46871,30 +46911,37 @@ application_number,status
 86779992,Approved
 86780202,Approved
 86780272,Approved
+86780292,Refused
 86780302,Refused
 86780372,Refused
 86780392,Approved
 86780422,Approved
 86780462,Approved
+86780472,Approved
 86780542,Approved
 86780562,Approved
 86780572,Approved
 86780592,Approved
 86780652,Approved
 86780802,Refused
+86780812,Approved
 86780832,Approved
+86780902,Refused
 86780922,Approved
 86781012,Refused
 86781122,Refused
 86781182,Approved
 86781252,Approved
+86781612,Approved
 86782022,Approved
 86782212,Approved
 86782442,Refused
 86782472,Approved
 86782582,Approved
 86782632,Approved
+86782692,Approved
 86782732,Approved
+86783032,Approved
 86783192,Approved
 86783252,Refused
 86783442,Approved
@@ -46907,6 +46954,7 @@ application_number,status
 86784442,Approved
 86784482,Refused
 86784992,Approved
+86785072,Refused
 86785192,Approved
 86785242,Refused
 86785342,Refused
@@ -46944,6 +46992,7 @@ application_number,status
 86797592,Refused
 86797622,Approved
 86797682,Approved
+86797792,Refused
 86797872,Refused
 86797882,Refused
 86797902,Refused
@@ -47035,6 +47084,7 @@ application_number,status
 86839392,Approved
 86841442,Approved
 86842102,Approved
+86846362,Approved
 86846762,Approved
 86847002,Approved
 86847092,Approved
@@ -47098,6 +47148,7 @@ application_number,status
 86855882,Approved
 86856622,Approved
 86857672,Approved
+86857982,Approved
 86858122,Approved
 86859022,Approved
 86859232,Approved
@@ -47120,6 +47171,7 @@ application_number,status
 86867802,Approved
 86867872,Approved
 86868092,Refused
+86868392,Approved
 86868542,Approved
 86868752,Refused
 86868762,Approved
@@ -47137,6 +47189,7 @@ application_number,status
 86871222,Approved
 86871232,Approved
 86871332,Refused
+86871452,Approved
 86871612,Refused
 86871802,Approved
 86872132,Approved
@@ -47152,11 +47205,15 @@ application_number,status
 86873812,Approved
 86873852,Approved
 86874692,Approved
+86875212,Approved
 86875362,Approved
 86875412,Refused
 86875642,Approved
+86876472,Approved
 86878002,Approved
+86878182,Approved
 86878772,Approved
+86879212,Approved
 86879722,Refused
 86880012,Approved
 86881352,Refused
@@ -47230,6 +47287,7 @@ application_number,status
 86900482,Approved
 86900862,Refused
 86907112,Approved
+86907252,Approved
 86907272,Refused
 86907652,Approved
 86907702,Approved
@@ -47250,6 +47308,7 @@ application_number,status
 86909702,Approved
 86910102,Approved
 86910122,Approved
+86910352,Approved
 86910552,Approved
 86910602,Approved
 86910792,Approved
@@ -47297,8 +47356,10 @@ application_number,status
 86925112,Approved
 86925272,Refused
 86925342,Approved
+86925492,Approved
 86925542,Refused
 86925572,Refused
+86925622,Approved
 86946512,Approved
 86946812,Refused
 86955352,Refused
@@ -47310,6 +47371,7 @@ application_number,status
 86961742,Approved
 86963232,Approved
 86963552,Refused
+86963772,Approved
 86964382,Approved
 86965012,Refused
 86971362,Approved
@@ -47340,6 +47402,7 @@ application_number,status
 86976532,Refused
 86976742,Approved
 86976802,Approved
+86976892,Refused
 86977092,Refused
 86977882,Approved
 86978082,Approved
@@ -47358,6 +47421,7 @@ application_number,status
 86986772,Approved
 86987112,Refused
 86992482,Approved
+86992812,Approved
 86992842,Refused
 86992892,Approved
 86992922,Approved
@@ -47505,7 +47569,9 @@ application_number,status
 87037702,Approved
 87038472,Approved
 87038902,Refused
+87038962,Refused
 87039432,Approved
+87039662,Refused
 87039792,Approved
 87039822,Approved
 87039912,Approved
@@ -47517,10 +47583,12 @@ application_number,status
 87053032,Approved
 87053172,Approved
 87053212,Approved
+87053272,Approved
 87053552,Approved
 87053682,Approved
 87053702,Approved
 87053832,Approved
+87053992,Approved
 87054092,Approved
 87054242,Approved
 87054322,Approved
@@ -47766,10 +47834,12 @@ application_number,status
 87225492,Approved
 87226302,Approved
 87226942,Refused
+87227522,Approved
 87227662,Approved
 87227702,Approved
 87227902,Approved
 87227942,Refused
+87227972,Approved
 87228082,Refused
 87228182,Approved
 87228282,Approved
@@ -47818,6 +47888,7 @@ application_number,status
 87242672,Approved
 87242722,Approved
 87242902,Approved
+87242912,Approved
 87242922,Approved
 87242952,Approved
 87243262,Approved
@@ -47893,6 +47964,9 @@ application_number,status
 87264462,Approved
 87265182,Approved
 87265462,Approved
+87265682,Approved
+87266082,Approved
+87266282,Approved
 87266992,Approved
 87267042,Approved
 87267732,Refused
@@ -47904,6 +47978,7 @@ application_number,status
 87272332,Approved
 87272422,Approved
 87273052,Refused
+87273352,Approved
 87273602,Approved
 87275222,Refused
 87283012,Approved
@@ -47912,6 +47987,7 @@ application_number,status
 87283492,Approved
 87283652,Refused
 87283782,Approved
+87284222,Approved
 87293042,Approved
 87293222,Approved
 87294072,Approved
@@ -47921,6 +47997,7 @@ application_number,status
 87303172,Approved
 87304702,Approved
 87306762,Approved
+87347762,Approved
 87402452,Approved
 87403262,Approved
 87403352,Approved
